@@ -1,0 +1,18 @@
+:root {
+  --elevation-low:
+    0 12px 28px -16 rgba(46, 52, 64, 0.55),
+    0 4px 12px -8 rgba(46, 52, 64, 0.45);
+}
+
+[data-theme="light"] {
+  --elevation-low:
+    0 10px 24px -16 rgba(46, 52, 64, 0.28),
+    0 4px 10px -8 rgba(46, 52, 64, 0.18);
+}
+
+[data-theme="dark"],
+[data-theme="nord"] {
+  --elevation-low:
+    0 14px 30px -16 rgba(0, 0, 0, 0.55),
+    0 6px 14px -10 rgba(0, 0, 0, 0.42);
+}
